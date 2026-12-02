@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rooftop Harvest</title>
+  <link rel="icon" href="data:,">
+  <style>
+    html, body { height: 100%; margin: 0; background: #452d30; }
+    body { display: grid; place-items: center; overflow: hidden; }
+    canvas { display: block; width: min(100vw, 177.778vh); height: auto; max-height: 100vh; touch-action: manipulation; }
+  </style>
+  <script defer src="src/config.js"></script>
+  <script defer src="src/random.js"></script>
+  <script defer src="src/crops.js"></script>
+  <script defer src="src/soil.js"></script>
+  <script defer src="src/world.js"></script>
+  <script defer src="src/gardener.js"></script>
+  <script defer src="src/particles.js"></script>
+  <script defer src="src/audio.js"></script>
+  <script defer src="src/render.js"></script>
+  <script defer src="src/hud.js"></script>
+  <script defer src="src/input.js"></script>
+  <script defer src="src/shots.js"></script>
+  <script defer src="src/main.js"></script>
+</head>
+<body><canvas id="garden" width="1280" height="720" aria-label="Rooftop Harvest. Click to start. Number keys select tools. Space ends the day. P pauses, M toggles sound, R restarts."></canvas></body>
+</html>
